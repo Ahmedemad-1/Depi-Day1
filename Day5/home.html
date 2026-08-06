@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ahmed Emad Day5</title>
+</head>
+<body>
+    <form action="thankyou.html" method="get">
+        <input type="hidden" name="UserID" value="09011" id="UserID">
+        <label for="Fname">First Name: </label>       
+        <input type="text" name="Fname" required id="Fname"><br>
+        <label for="Lname">Last name: </label>
+        <input type="text" name="Lname" required><br>
+        <label for="email">Email: </label>
+        <input type="email" id="email" name="Email" required><br>
+        <label for="pass">Password: </label>
+        <input type="password" name="Password" id="pass" ><br>
+        <label for="pass2">Re-enter Password: </label>
+        <input type="password" name="Password" id="pass2"><br>
+        <label for="bd">Birthday: </label>
+        <input type="date" name="BD" id="bd"><br>
+        <label for="pic">Profile Picture: </label>
+        <input type="file" name="Picture" id="pic"><br>
+        <label for="gender">Gender: </label><br>
+        <input type="checkbox" name="Gender" id="male" value="Male">
+        <label for="male">Male</label> <br>
+        <input type="checkbox" name="Gender" id="female" value="Female">
+        <label for="female">Female</label><br>
+        <label for="faculty">Faculty: </label>
+        <select name="Faculty" id="faculty">
+            <option disabled selected>Select a Faculty</option>
+            <option value="BFCAI">BFCAI</option>
+            <option value="AUC">AUC</option>
+            <option value="GUC">GUC</option>
+            <option value="Other">Other</option>
+        </select><br>
+        <label for="interests">Interests: </label>
+        <input type="checkbox" name="interests" id="Programming" value="Programming">
+        <label for="Programming">Programming</label><br>
+        <input type="checkbox" name="interests" id="Reading" value="Reading">
+        <label for="Reading">Reading</label><br>
+        <input type="checkbox" name="interests" id="Running" value="Running">
+        <label for="Running">Running</label><br>
+        <input type="checkbox" name="interests" id="Swimming" value="Swimming">
+        <label for="Swimming">Swimming</label><br>
+        <label for="about">About You:</label><br>
+        <textarea name="About" id="about"></textarea><br>
+        <input type="checkbox" name="agree" id="agree" required>
+        <label for="agree">I agree to <a href="terms.html">terms and condition</a></label><br>
+        
+        <input type="submit">
+        <input type="reset">
+    </form>
+    
+</body>
+</html>
